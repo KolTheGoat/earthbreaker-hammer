@@ -1,0 +1,15 @@
+name: EarthbreakerHammer
+version: ${version}
+main: com.modforge.earthbreaker.EarthbreakerHammerPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable OP hammer with ground smash, knockback rings, and quake particles.
+commands:
+  earthbreaker:
+    description: Gives the player an Earthbreaker Hammer.
+    usage: /earthbreaker
+    permission: earthbreaker.give
+permissions:
+  earthbreaker.give:
+    description: Allows giving Earthbreaker Hammers.
+    default: op
