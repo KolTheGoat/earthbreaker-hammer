@@ -11,8 +11,8 @@ import org.bukkit.NamespacedKey;
 import org.bukkit.Particle;
 import org.bukkit.Sound;
 import org.bukkit.command.Command;
+import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
-import org.bukkit.command.TabExecutor;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
@@ -29,7 +29,7 @@ import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.util.Vector;
 
-public final class EarthbreakerHammerPlugin extends JavaPlugin implements Listener, TabExecutor {
+public final class EarthbreakerHammerPlugin extends JavaPlugin implements Listener, CommandExecutor {
     private static final long SMASH_COOLDOWN_MS = 5_500;
     private static final double SMASH_RADIUS = 5.25;
     private static final double SMASH_DAMAGE = 11.0;
